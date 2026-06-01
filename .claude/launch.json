@@ -3,9 +3,9 @@
   "configurations": [
     {
       "name": "site",
-      "runtimeExecutable": "~/.local/state/fnm_multishells/91998_1778908850730/bin/node",
+      "runtimeExecutable": "node",
       "runtimeArgs": ["../FantasyGM/scripts/serve.mjs"],
-      "autoPort": true
+      "port": 9876
     }
   ]
 }
